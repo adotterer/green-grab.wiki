@@ -65,12 +65,12 @@
     </tr>
       <tr>
         <td><code>itemName</code></td>
-        <td>string</td>
+        <td>string(100)</td>
         <td>not null</td>
       </tr>
       <tr>
         <td><code>description</code></td>
-        <td>string</td>
+        <td>text</td>
         <td>not null</td>
       </tr>
       <tr>
@@ -125,7 +125,7 @@
     </tr>
       <tr>
         <td><code>categoryName</code></td>
-        <td>string</td>
+        <td>string(40)</td>
         <td>not null, unique</td>
       </tr>
   </tbody>
