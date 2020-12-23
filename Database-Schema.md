@@ -88,6 +88,11 @@
         <td>integer</td>
         <td>(null means not sold)</td>
       </tr>
+<tr>
+        <td><code>location</code></td>
+        <td>string</td>
+        <td>not null</td>
+      </tr>
       <tr>
         <td><code>createdAt</code></td>
         <td>datetime</td>
