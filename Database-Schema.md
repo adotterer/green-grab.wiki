@@ -109,6 +109,8 @@
 
 - <code>sellerId</code> references <code>Users</code>
 - <code>buyerId</code> references <code>Users</code>
+- <code>Items</code> has many <code>Categories</code>
+- <code>Items</code> has many <code>Images</code>
 
 <br />
 
