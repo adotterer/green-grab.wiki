@@ -88,11 +88,6 @@
         <td>integer</td>
         <td>(null means not sold)</td>
       </tr>
-<tr>
-        <td><code>location</code></td>
-        <td>string</td>
-        <td>not null</td>
-      </tr>
       <tr>
         <td><code>createdAt</code></td>
         <td>datetime</td>
@@ -113,6 +108,55 @@
 - <code>Items</code> has many <code>Images</code>
 
 <br />
+
+# Locations
+
+<table role="table">
+  <thead>
+    <tr>
+      <th>column name</th>
+      <th>data type</th>
+      <th>details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>id</code></td>
+      <td>integer serial</td>
+      <td>not null, primary key</td>
+    </tr>
+      <tr>
+        <td><code>latitude</code></td>
+        <td>float</td>
+        <td>not null</td>
+      </tr>
+<tr>
+        <td><code>longitude</code></td>
+        <td>float</td>
+        <td>not null</td>
+      </tr>
+<tr>
+        <td><code>city</code></td>
+        <td>string(255)</td>
+        <td>not null</td>
+      </tr>
+<tr>
+        <td><code>state</code></td>
+        <td>string(255)</td>
+        <td>not null</td>
+      </tr>
+<tr>
+        <td><code>userId</code></td>
+        <td>integer</td>
+        <td>not null</td>
+      </tr>
+  </tbody>
+</table>
+<br />
+
+- <code>userId</code> references <code>Users</code>
+- <code>Locations</code> have one <code>User</code>
+
 
 # Categories
 
