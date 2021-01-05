@@ -157,6 +157,7 @@
 - <code>userId</code> references <code>Users</code>
 - <code>Locations</code> have one <code>User</code>
 
+<br />
 
 # Categories
 
